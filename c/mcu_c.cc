@@ -499,6 +499,9 @@ mcu_dynamic_scheme_t* mcu_scheme_create(mcu_hct_t source_color,
     case MCU_VARIANT_FRUIT_SALAD:
       scheme = std::make_unique<mcu::SchemeFruitSalad>(hct, is_dark, contrast_level);
       break;
+    default:
+      scheme = std::make_unique<mcu::SchemeTonalSpot>(hct, is_dark, contrast_level);
+      break;
   }
   return new mcu_dynamic_scheme(std::move(scheme));
 }

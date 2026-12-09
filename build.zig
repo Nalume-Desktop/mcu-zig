@@ -34,6 +34,7 @@ const cpp_flags = [_][]const u8{
     "-std=c++17",
     "-fno-exceptions",
     "-fno-rtti",
+    "-D_USE_MATH_DEFINES",
 };
 
 pub fn build(b: *std.Build) void {

@@ -77,23 +77,23 @@ pub const QuantizerResult = struct {
 
 pub const utils = struct {
     pub fn red(argb: Argb) u8 {
-        return @intCast(c.mcu_red_from_int(argb));
+        return @truncate(argb >> 16);
     }
 
     pub fn green(argb: Argb) u8 {
-        return @intCast(c.mcu_green_from_int(argb));
+        return @truncate(argb >> 8);
     }
 
     pub fn blue(argb: Argb) u8 {
-        return @intCast(c.mcu_blue_from_int(argb));
+        return @truncate(argb);
     }
 
     pub fn alpha(argb: Argb) u8 {
-        return @intCast(c.mcu_alpha_from_int(argb));
+        return @truncate(argb >> 24);
     }
 
     pub fn argbFromRgb(r: u8, g: u8, b: u8) Argb {
-        return c.mcu_argb_from_rgb(r, g, b);
+        return 0xff000000 | (@as(Argb, r) << 16) | (@as(Argb, g) << 8) | @as(Argb, b);
     }
 
     pub fn argbFromRgba(r: u8, g: u8, b: u8, a: u8) Argb {
@@ -105,7 +105,7 @@ pub const utils = struct {
     }
 
     pub fn isOpaque(argb: Argb) bool {
-        return c.mcu_is_opaque(argb);
+        return alpha(argb) == 0xff;
     }
 
     pub fn sanitizeDegreesInt(degrees: i32) i32 {
