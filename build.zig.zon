@@ -1,0 +1,21 @@
+.{
+    .name = .mcu_zig,
+    .version = "0.1.0",
+    .dependencies = .{
+        .material_color_utilities = .{
+            .url = "https://github.com/material-foundation/material-color-utilities/archive/fac5217ed82f8e9674d4b23e590afd33862fcd2b.tar.gz",
+            .hash = "N-V-__8AAKpkVwB6Y8Yz3V7fL13mWfzHlBF2uGQWSQ1dFrpG",
+        },
+    },
+    .minimum_zig_version = "0.17.0",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "c",
+        "shim",
+        "src",
+        "README.md",
+        "LICENSE",
+    },
+    .fingerprint = 0x65be3677a27dc172,
+}
