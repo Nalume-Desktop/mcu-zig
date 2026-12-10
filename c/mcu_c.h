@@ -166,13 +166,7 @@ void mcu_free_argb_list(mcu_argb_list_t* list);
 void mcu_free_hct_list(mcu_hct_list_t* list);
 
 /* Utils */
-int mcu_red_from_int(mcu_argb_t argb);
-int mcu_green_from_int(mcu_argb_t argb);
-int mcu_blue_from_int(mcu_argb_t argb);
-int mcu_alpha_from_int(mcu_argb_t argb);
-mcu_argb_t mcu_argb_from_rgb(int red, int green, int blue);
 mcu_argb_t mcu_argb_from_linrgb(mcu_vec3_t linrgb);
-bool mcu_is_opaque(mcu_argb_t argb);
 int mcu_sanitize_degrees_int(int degrees);
 double mcu_sanitize_degrees_double(double degrees);
 double mcu_diff_degrees(double a, double b);

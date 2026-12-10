@@ -223,17 +223,9 @@ void mcu_free_hct_list(mcu_hct_list_t* list) {
 }
 
 /* Utils */
-int mcu_red_from_int(mcu_argb_t argb) { return mcu::RedFromInt(argb); }
-int mcu_green_from_int(mcu_argb_t argb) { return mcu::GreenFromInt(argb); }
-int mcu_blue_from_int(mcu_argb_t argb) { return mcu::BlueFromInt(argb); }
-int mcu_alpha_from_int(mcu_argb_t argb) { return mcu::AlphaFromInt(argb); }
-mcu_argb_t mcu_argb_from_rgb(int red, int green, int blue) {
-  return mcu::ArgbFromRgb(red, green, blue);
-}
 mcu_argb_t mcu_argb_from_linrgb(mcu_vec3_t linrgb) {
   return mcu::ArgbFromLinrgb(mcu::Vec3{linrgb.a, linrgb.b, linrgb.c});
 }
-bool mcu_is_opaque(mcu_argb_t argb) { return mcu::IsOpaque(argb); }
 int mcu_sanitize_degrees_int(int degrees) {
   return mcu::SanitizeDegreesInt(degrees);
 }

@@ -158,13 +158,7 @@ pub extern "c" fn mcu_free_argb_list(list: *ArgbList) void;
 pub extern "c" fn mcu_free_hct_list(list: *HctList) void;
 
 // Utils
-pub extern "c" fn mcu_red_from_int(argb: Argb) c_int;
-pub extern "c" fn mcu_green_from_int(argb: Argb) c_int;
-pub extern "c" fn mcu_blue_from_int(argb: Argb) c_int;
-pub extern "c" fn mcu_alpha_from_int(argb: Argb) c_int;
-pub extern "c" fn mcu_argb_from_rgb(red: c_int, green: c_int, blue: c_int) Argb;
 pub extern "c" fn mcu_argb_from_linrgb(linrgb: Vec3) Argb;
-pub extern "c" fn mcu_is_opaque(argb: Argb) bool;
 pub extern "c" fn mcu_sanitize_degrees_int(degrees: c_int) c_int;
 pub extern "c" fn mcu_sanitize_degrees_double(degrees: f64) f64;
 pub extern "c" fn mcu_diff_degrees(a: f64, b: f64) f64;
